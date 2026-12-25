@@ -6,7 +6,7 @@ This was Lab 7 in ME 461, Computer Control of Mechanical Systems, at the Univers
 
 Lucas Lombana Arias · Simi Kama · Grace Carsello · Nick Karamanian
 
-<a href="https://www.youtube.com/watch?v=Vw0cQwGXFv0"><img src="workspace/lab7/media/segbot_preview.webp" alt="Sped-up preview: the robot balancing, turning and driving around the arena floor" width="300"></a>
+<a href="https://www.youtube.com/watch?v=Vw0cQwGXFv0"><img src="workspace/lab7/media/segbot_preview.webp" alt="Sped-up preview: the robot balancing, turning, and driving around the arena floor" width="300"></a>
 
 **[Watch it on YouTube](https://www.youtube.com/watch?v=Vw0cQwGXFv0)** (14 s)
 
@@ -49,7 +49,7 @@ We tuned these by hand on the robot.
 
 ## What is ours and what is course code
 
-We wrote the balance, steering and speed control in `lab7_main.c`, on top of the starter project from the course. The Kalman filter code came with the lab handout, and we added it to our program and tuned it. The laptop program is the one the course provides, with small changes.
+We wrote the balance, steering, and speed control in `lab7_main.c`, on top of the starter project from the course. The Kalman filter code came with the lab handout, and we added it to our program and tuned it. The laptop program is the one the course provides, with small changes.
 
 The other files in `workspace/lab7` are Texas Instruments and course support code. The course code is at [COECSL/ME461Fall26](https://github.com/COECSL/ME461Fall26), by Dan Block and the ME 461 staff, who also supplied the robot.
 
